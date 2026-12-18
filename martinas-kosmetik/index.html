@@ -482,10 +482,9 @@ a.chip:hover { border-color: var(--acc); transform: translateY(-1px); }
 .foot ul { display: grid; gap: 10px; }
 .foot a { text-decoration: none; transition: color .25s; }
 .foot a:hover { color: var(--on-dark); }
-.giant { font: italic var(--hw, 500) clamp(70px, 16vw, 260px)/.85 var(--serif); letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 1.5px var(--dark-3); white-space: nowrap; text-align: center; user-select: none; transition: -webkit-text-stroke-color .8s; background: linear-gradient(90deg, var(--acc), var(--spark)) 0 0 / 0% 100% no-repeat; -webkit-background-clip: text; background-clip: text; }
+.giant { font: italic var(--hw, 500) clamp(70px, 16vw, 260px)/.85 var(--serif); letter-spacing: -0.04em; color: transparent; white-space: nowrap; text-align: center; user-select: none; background: linear-gradient(90deg, var(--acc), var(--spark)) 0 0 / 0% 100% no-repeat, linear-gradient(var(--dark-3), var(--dark-3)); -webkit-background-clip: text; background-clip: text; }
 .giant.on { animation: fillin 2.4s var(--ease) .3s forwards; }
-@keyframes fillin { 70% { -webkit-text-stroke-color: var(--dark-3); } to { background-size: 100% 100%; -webkit-text-stroke-color: transparent; } }
-.foot:hover .giant { -webkit-text-stroke-color: var(--acc); }
+@keyframes fillin { to { background-size: 100% 100%, 100% 100%; } }
 .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 26px; border-top: 1px solid var(--dark-3); font-size: 13.5px; }
 .foot-bottom a { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -566,7 +565,7 @@ a.chip:hover { border-color: var(--acc); transform: translateY(-1px); }
   .rv-img img { transform: none !important; }
   .quote-big .w { opacity: 1; }
   .quote-big .w.hl { background-size: 100% 4px; }
-  .giant { background-size: 100% 100%; }
+  .giant { background-size: 100% 100%, 100% 100%; }
 }
 
 
